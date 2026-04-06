@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study | Zeeshan CRO</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        }
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAFAFA;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .text-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body class="text-slate-800 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full top-0 z-50 glass-nav border-b border-slate-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="font-display text-2xl font-bold tracking-tight text-brand-950">ZEESHAN<span
+                    class="text-brand-500">.</span></div>
+            <a href="mailto:zeeshansarwar30@gmail.com"
+                class="bg-brand-950 text-white px-7 py-2.5 rounded-full text-sm font-medium hover:bg-brand-600 transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5">Contact
+                Me</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-40 pb-20 md:pt-52 md:pb-32 overflow-hidden bg-white">
+        <!-- Abstract gradient shapes -->
+        <div
+            class="absolute top-0 right-0 -mr-20 -mt-20 w-[30rem] h-[30rem] bg-brand-50 rounded-full mix-blend-multiply filter blur-3xl opacity-70">
+        </div>
+        <div
+            class="absolute top-40 left-0 -ml-20 w-80 h-80 bg-blue-50 rounded-full mix-blend-multiply filter blur-3xl opacity-70">
+        </div>
+
+        <div class="max-w-5xl mx-auto px-6 relative z-10 text-center animate-fade-in-up">
+            <div
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-50 border border-slate-200 text-brand-600 text-xs font-semibold tracking-wide uppercase mb-10 shadow-sm transition-transform hover:scale-105 cursor-default">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                </span>
+                Legal Sector • CRO Case Study
+            </div>
+
+            <h1
+                class="font-display text-5xl md:text-7xl font-extrabold tracking-tight text-brand-950 mb-8 leading-[1.1]">
+                Optimizing the <br class="hidden md:block" /> <span class="text-gradient">"Free Claim Check"</span>
+                Journey
+            </h1>
+
+            <p class="text-lg md:text-2xl text-slate-500 max-w-3xl mx-auto leading-relaxed font-light">
+                How a series of strategic UX shifts led to a <strong class="font-semibold text-slate-700">22% increase
+                    in qualified lead volume</strong> for a leading law firm.
+            </p>
+        </div>
+    </section>
+
+    <!-- Methodology Ticker (Clean) -->
+    <section class="border-y border-slate-200 bg-slate-50 py-8 relative z-20">
+        <div
+            class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-center items-center gap-6 md:gap-12 text-sm font-semibold text-slate-500 uppercase tracking-widest">
+            <span
+                class="hidden md:inline-block text-brand-900 border-r border-slate-300 pr-12 font-bold">Methodology</span>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+                <span class="flex items-center gap-2 hover:text-brand-600 transition-colors"><svg class="w-5 h-5"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                        </path>
+                    </svg> Microsoft Clarity</span>
+                <span class="flex items-center gap-2 hover:text-brand-600 transition-colors"><svg class="w-5 h-5"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z">
+                        </path>
+                    </svg> VWO Testing</span>
+                <span class="flex items-center gap-2 hover:text-brand-600 transition-colors"><svg class="w-5 h-5"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z">
+                        </path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"></path>
+                    </svg> Heatmap Analysis</span>
+                <span class="flex items-center gap-2 hover:text-brand-600 transition-colors"><svg class="w-5 h-5"
+                        fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z">
+                        </path>
+                    </svg> Session Recordings</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Primary Metric (Heroic Callout) -->
+    <section class="py-32 bg-white relative">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="text-sm font-bold text-brand-500 uppercase tracking-widest mb-6">Primary Impact</h2>
+            <div class="inline-block relative">
+                <div
+                    class="absolute -inset-4 bg-gradient-to-r from-brand-500 to-blue-300 blur-2xl opacity-20 rounded-full animate-pulse-slow">
+                </div>
+                <div
+                    class="relative text-8xl md:text-[11rem] font-display font-black text-brand-950 tracking-tighter leading-none mb-8">
+                    +22%
+                </div>
+            </div>
+            <p class="text-2xl md:text-4xl text-slate-600 font-medium tracking-tight">Increase in Conversion Rate</p>
+        </div>
+    </section>
+
+    <!-- The Friction Points -->
+    <section class="py-32 bg-slate-50 relative border-y border-slate-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-20">
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-brand-950 mb-6">The Friction Points</h2>
+                <p class="text-xl text-slate-500 leading-relaxed">Before we could optimize, we had to identify the
+                    silent conversion killers in the user journey.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 md:gap-10">
+                <!-- Friction 1 -->
+                <div
+                    class="bg-white p-12 rounded-[2rem] shadow-sm border border-slate-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 group">
+                    <div
+                        class="w-16 h-16 bg-red-50 text-red-500 rounded-2xl flex items-center justify-center mb-8 transition-transform group-hover:scale-110 group-hover:rotate-3 duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-950 mb-4">Passive Headline</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">"Request a call back" lacked urgency and specific
+                        value. It gave users no compelling reason to act.</p>
+                </div>
+                <!-- Friction 2 -->
+                <div
+                    class="bg-white p-12 rounded-[2rem] shadow-sm border border-slate-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 group">
+                    <div
+                        class="w-16 h-16 bg-amber-50 text-amber-500 rounded-2xl flex items-center justify-center mb-8 transition-transform group-hover:scale-110 group-hover:rotate-3 duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-950 mb-4">Analysis Paralysis</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">The top navigation bar offered too many exit
+                        points, leading highly intented users away from the main goal.</p>
+                </div>
+                <!-- Friction 3 -->
+                <div
+                    class="bg-white p-12 rounded-[2rem] shadow-sm border border-slate-100 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 group">
+                    <div
+                        class="w-16 h-16 bg-slate-100 text-slate-500 rounded-2xl flex items-center justify-center mb-8 transition-transform group-hover:scale-110 group-hover:rotate-3 duration-300">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-brand-950 mb-4">Low Trust</h3>
+                    <p class="text-slate-600 text-lg leading-relaxed">No social proof was visible above the fold,
+                        creating hesitation for users handing over sensitive personal details.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Strategy & Transformation -->
+    <section class="py-32 bg-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+                <!-- Left: Typography & Hypothesis -->
+                <div>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold text-brand-950 mb-10">The Strategy &
+                        Execution</h2>
+
+                    <blockquote
+                        class="text-2xl md:text-3xl text-brand-900 font-medium italic border-l-4 border-brand-500 pl-8 mb-10 leading-snug">
+                        "If we remove the navigation and lead with a bold, trust-heavy value proposition..."
+                    </blockquote>
+                    <p class="text-slate-600 text-xl mb-12 leading-relaxed font-light">
+                        The hypothesis focused on narrowing the user's focus to a single goal while reinforcing their
+                        decision with Trustpilot validation immediately. We shifted the psychology from "we will call
+                        you" to "get expert advice now".
+                    </p>
+
+                    <div class="space-y-6 bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                        <h4 class="font-bold text-brand-950 tracking-widest uppercase text-sm mb-6">Key Implementations
+                        </h4>
+
+                        <div class="flex gap-5 items-start">
+                            <div
+                                class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <p class="text-slate-700 text-lg">Changed CTA to "Get Personal Legal Advice From a No Win No
+                                Fee Solicitor"</p>
+                        </div>
+                        <div class="flex gap-5 items-start">
+                            <div
+                                class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <p class="text-slate-700 text-lg">Integrated Trustpilot review summary above the fold</p>
+                        </div>
+                        <div class="flex gap-5 items-start">
+                            <div
+                                class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <p class="text-slate-700 text-lg">Switched to a high-contrast Blue color palette</p>
+                        </div>
+                        <div class="flex gap-5 items-start">
+                            <div
+                                class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 text-brand-600 flex items-center justify-center">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <p class="text-slate-700 text-lg">Removed global navigation to create a dedicated landing
+                                experience</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Visuals -->
+                <div class="space-y-10">
+                    <!-- Before container -->
+                    <div
+                        class="bg-slate-50 p-8 rounded-[2rem] border border-slate-100 shadow-sm relative overflow-hidden group">
+                        <span
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-5 py-2 bg-slate-900/90 backdrop-blur-sm text-white text-sm font-bold uppercase tracking-widest rounded-xl z-20 pointer-events-none shadow-xl">Before</span>
+                        <img src="image/before_1.jpg" alt="Before Screenshot" onclick="openModal(0)"
+                            class="w-full h-auto rounded-xl transition-transform duration-700 group-hover:scale-[1.02] cursor-pointer" />
+                    </div>
+                    <!-- After container -->
+                    <div
+                        class="bg-brand-50 p-8 rounded-[2rem] border-2 border-brand-100 shadow-xl shadow-brand-500/5 relative overflow-hidden group">
+                        <span
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 px-5 py-2 bg-brand-600/90 backdrop-blur-sm text-white text-sm font-bold uppercase tracking-widest rounded-xl z-20 pointer-events-none shadow-xl shadow-brand-500/30">After</span>
+                        <img src="image/after_1.jpg" alt="After Screenshot" onclick="openModal(1)"
+                            class="w-full h-auto rounded-xl border border-brand-100 transition-transform duration-700 group-hover:scale-[1.02] cursor-pointer" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Footer -->
+    <footer class="bg-brand-950 text-white py-32 relative overflow-hidden">
+        <!-- Abstract background shape -->
+        <div
+            class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[50rem] h-[50rem] bg-brand-600 rounded-full mix-blend-screen filter blur-[100px] opacity-20">
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="font-display text-4xl md:text-6xl font-bold mb-8 tracking-tight">Want similar results for your
+                business?</h2>
+            <p class="text-brand-100 text-xl font-light mb-12 max-w-2xl mx-auto leading-relaxed">Let's audit your funnel
+                and uncover hidden revenue completely free. Schedule a strategy session today.</p>
+            <a href="mailto:zeeshansarwar30@gmail.com"
+                class="inline-flex items-center justify-center bg-white text-brand-950 px-10 py-5 rounded-full font-bold text-lg hover:bg-brand-50 transition-all duration-300 shadow-[0_0_40px_rgba(255,255,255,0.1)] hover:shadow-[0_0_60px_rgba(255,255,255,0.25)] hover:-translate-y-1">
+                Contact Me
+                <svg class="w-6 h-6 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3">
+                    </path>
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="imageModal"
+        class="fixed inset-0 z-[100] hidden items-center justify-center bg-brand-950/95 backdrop-blur-sm p-4 transition-opacity">
+        <button onclick="closeModal()"
+            class="absolute top-6 right-6 text-white/50 hover:text-white transition-colors z-[110]">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+
+        <button onclick="changeImage(-1)"
+            class="absolute left-6 top-1/2 transform -translate-y-1/2 text-white/50 hover:text-white transition-colors p-4 z-[110]">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+        </button>
+
+        <img id="modalImage" src=""
+            class="max-w-full max-h-[90vh] object-contain rounded-lg shadow-2xl transition-all duration-300"
+            alt="Full screen screenshot" />
+
+        <button onclick="changeImage(1)"
+            class="absolute right-6 top-1/2 transform -translate-y-1/2 text-white/50 hover:text-white transition-colors p-4 z-[110]">
+            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+        </button>
+    </div>
+
+    <script>
+        const images = ['image/before_1.jpg', 'image/after_1.jpg'];
+        let currentIndex = 0;
+
+        const modal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+
+        function openModal(index) {
+            currentIndex = index;
+            modalImage.src = images[currentIndex];
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function changeImage(dir) {
+            currentIndex += dir;
+            if (currentIndex < 0) currentIndex = images.length - 1;
+            if (currentIndex >= images.length) currentIndex = 0;
+
+            modalImage.style.opacity = '0';
+            setTimeout(() => {
+                modalImage.src = images[currentIndex];
+                modalImage.style.opacity = '1';
+            }, 150);
+        }
+
+        modal.addEventListener('click', function (e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (!modal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeModal();
+                if (e.key === 'ArrowLeft') changeImage(-1);
+                if (e.key === 'ArrowRight') changeImage(1);
+            }
+        });
+    </script>
+</body>
+
+</html>
